@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="Gladar" width="160"></p>
 
-# Gladar
+# Gladar流量监控
 
 **Lightweight Liquid Glass Network Monitor for Windows 10 & Windows 11 (~640 KB Single Executable)**  
 **轻量级液态玻璃桌面网速悬浮窗 & 系统监控工具（约 640 KB 单文件绿色版）**
