@@ -1,0 +1,46 @@
+# Gladar
+
+**Lightweight Liquid Glass Network Monitor for Windows 10 & Windows 11 (~640 KB Single Executable)**  
+**轻量级液态玻璃桌面网速悬浮窗 & 系统监控工具（约 640 KB 单文件绿色版）**
+
+---
+
+## ✨ Key Features / 核心特性
+
+- **Liquid Glass Optical Refraction / 液态玻璃边缘折射**  
+  Real-time DXGI desktop capture with HLSL optical edge refraction, adaptive black/white text contrast based on background brightness, and customizable glass tints, opacity, refraction power, and rim width.  
+  实时 DXGI 桌面穿透渲染，支持边缘折射光影、根据桌面明暗自动切换黑白字体，提供多种玻璃色调与实时滑动条调节。
+
+- **Flexible Widget Layouts / 多种悬浮窗版式**  
+  Supports Vertical Rounded, Vertical Square, Horizontal Rounded, and Horizontal Square layouts with smooth 60%–130% scaling and jitter-free unit alignment.  
+  支持圆角、直角、横版圆角、横版直角四种样式，60%–130% 无级缩放，单位位置固定不抖动。
+
+- **Accurate Per-Process External Traffic (ETW) / 精准按进程外网测速**  
+  Powered by Windows kernel ETW (`NT Kernel Logger`) to monitor real external TCP/UDP (IPv4 & IPv6) traffic per process, synchronized 1:1 between the floating widget and detail monitor.  
+  基于 Windows 内核 ETW 事件追踪，仅统计真实外网连接（TCP/UDP、IPv4/IPv6），悬浮窗与详情监控数据完全同步。
+
+- **Native Glass Detail Monitor / 纯原生透明毛玻璃详情面板**  
+  Zero WebView2 or external runtime dependencies. Instant launch with 4 tabs: **Processes**, **Network**, **Ports**, and **System Hardware Info**, supporting column sorting, right-click actions, and custom transparency.  
+  纯原生 Direct2D 绘制，零运行环境依赖，点击秒开「进程监控 / 网络监控 / 端口监控 / 本机信息」，支持排序、右键定位文件与调节透明度。
+
+- **Bilingual UI / 中英双语自适应**  
+  Automatically matches Windows system language (Chinese / English) with instant manual switching in the context menu.  
+  自动跟随系统语言，并可在右键菜单中随时切换中文或 English。
+
+---
+
+## 📥 Download & Usage / 下载与使用
+
+1. Go to [**Releases**](https://github.com/Eddyyyyyyyyyyyyyy/Gladar/releases) and download `Gladar.exe`.  
+   前往 [**Releases 页面**](https://github.com/Eddyyyyyyyyyyyyyy/Gladar/releases) 下载单文件 `Gladar.exe`。
+2. **Right-click `Gladar.exe` -> Run as administrator** (Administrator privileges are required to enable Windows ETW per-process network monitoring; otherwise speeds will display `0`).  
+   **右键 `Gladar.exe` -> 以管理员身份运行**（开启 Windows ETW 按进程外网测速需要管理员权限，普通权限运行将显示为 `0`）。
+3. **Double-click** the floating widget to open the detail monitor; **Right-click** to customize tint, style, size, transparency, refraction, and language.  
+   **双击**悬浮窗打开监控详情，**右键**呼出自定义菜单。
+
+---
+
+## 💻 System Requirements / 系统要求
+
+- Windows 10 (1803+) / Windows 11 (x64)
+- No extra runtime or installation required (single portable `.exe`).
