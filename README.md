@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Gladar" width="160"></p>
+
 # Gladar
 
 **Lightweight Liquid Glass Network Monitor for Windows 10 & Windows 11 (~640 KB Single Executable)**  
@@ -37,6 +39,28 @@
    **右键 `Gladar.exe` -> 以管理员身份运行**（开启 Windows ETW 按进程外网测速需要管理员权限，普通权限运行将显示为 `0`）。
 3. **Double-click** the floating widget to open the detail monitor; **Right-click** to customize tint, style, size, transparency, refraction, and language.  
    **双击**悬浮窗打开监控详情，**右键**呼出自定义菜单。
+
+---
+
+## 📷 Screenshots / 界面预览
+
+### 悬浮窗 · Floating Widget
+
+| 横版圆角 | 横版 · 实时数值 |
+| --- | --- |
+| ![](assets/screenshots/widget-horizontal.png) | ![](assets/screenshots/widget-horizontal-stats.png) |
+
+| 竖版圆角 | 竖版 · 直角（带图例） |
+| --- | --- |
+| ![](assets/screenshots/widget-vertical.png) | ![](assets/screenshots/widget-vertical-legacy.png) |
+
+### 自定义 · Context Menu
+
+![](assets/screenshots/context-menu.png)
+
+### 详情监控 · Detail Monitor
+
+![](assets/screenshots/detail-monitor.png)
 
 ---
 
