@@ -33,13 +33,15 @@
 
 ## 📥 Download & Usage / 下载与使用
 
-1. Go to [**Releases**](https://github.com/Eddyyyyyyyyyyyyyy/Gladar/releases) and download `Gladar.exe`.  
-   前往 [**Releases 页面**](https://github.com/Eddyyyyyyyyyyyyyy/Gladar/releases) 下载单文件 `Gladar.exe`。
-2. **Right-click `Gladar.exe` -> Run as administrator** (Administrator privileges are required to enable Windows ETW per-process network monitoring; otherwise speeds will display `0`).  
-   **右键 `Gladar.exe` -> 以管理员身份运行**（开启 Windows ETW 按进程外网测速需要管理员权限，普通权限运行将显示为 `0`）。
+- **Microsoft Store（推荐 / Recommended）**：前往 [**Microsoft Store 安装 Gladar（MSIX 版）**](https://apps.microsoft.com/detail/9n67kvwwsp85?hl=zh-CN&gl=US)，自动更新更省心。  
+  Install from [**Microsoft Store (Recommended)**](https://apps.microsoft.com/detail/9n67kvwwsp85?hl=zh-CN&gl=US) for automatic updates.
+
+1. Or go to [**Releases**](https://github.com/Eddyyyyyyyyyyyyyy/Gladar/releases) to download GladarSetup-1.1.0.exe or portable Gladar.exe.  
+   或前往 [**Releases 页面**](https://github.com/Eddyyyyyyyyyyyyyy/Gladar/releases) 下载安装器 GladarSetup-1.1.0.exe 或单文件 Gladar.exe。
+2. **Run as administrator** if you want full Windows ETW per-process external network monitoring (you can also enable auto-start with admin privileges in settings).  
+   如需按进程外网 ETW 测速，请**以管理员身份运行**（也可在设置中开启免 UAC 管理员开机自启）。
 3. **Double-click** the floating widget to open the detail monitor; **Right-click** to customize tint, style, size, transparency, refraction, and language.  
    **双击**悬浮窗打开监控详情，**右键**呼出自定义菜单。
-
 ---
 
 ## 📷 Screenshots / 界面预览
